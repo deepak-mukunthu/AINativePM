@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Native PM: AI-Powered Product Management</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="logo">
+                    <span class="logo-icon">🤖</span>
+                    AI Native PM
+                </h1>
+                <nav class="nav">
+                    <button class="nav-btn active" data-view="dashboard">Dashboard</button>
+                    <button class="nav-btn" data-view="workflows">Workflows</button>
+                    <button class="nav-btn" data-view="templates">Templates</button>
+                    <button class="nav-btn" data-view="history">History</button>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main">
+            <!-- Dashboard View -->
+            <div id="dashboard-view" class="view active">
+                <div class="hero">
+                    <h2 class="hero-title">Welcome to your PM Command Center</h2>
+                    <p class="hero-subtitle">Run AI-powered workflows to optimize your product management tasks</p>
+                </div>
+
+                <div class="quick-actions">
+                    <h3 class="section-title">Quick Actions</h3>
+                    <div class="card-grid">
+                        <div class="quick-action-card" data-workflow="prd">
+                            <div class="card-icon">📝</div>
+                            <h4 class="card-title">Generate PRD</h4>
+                            <p class="card-description">Create comprehensive product requirements document</p>
+                        </div>
+                        <div class="quick-action-card" data-workflow="roadmap">
+                            <div class="card-icon">🗺️</div>
+                            <h4 class="card-title">Plan Roadmap</h4>
+                            <p class="card-description">Create quarterly roadmap with prioritized initiatives</p>
+                        </div>
+                        <div class="quick-action-card" data-workflow="competitor">
+                            <div class="card-icon">🔍</div>
+                            <h4 class="card-title">Competitor Analysis</h4>
+                            <p class="card-description">Analyze competitor features and positioning</p>
+                        </div>
+                        <div class="quick-action-card" data-workflow="metrics">
+                            <div class="card-icon">📈</div>
+                            <h4 class="card-title">Analyze Metrics</h4>
+                            <p class="card-description">Interpret product metrics and trends</p>
+                        </div>
+                        <div class="quick-action-card" data-workflow="stakeholder">
+                            <div class="card-icon">👥</div>
+                            <h4 class="card-title">Stakeholder Update</h4>
+                            <p class="card-description">Generate executive summary and updates</p>
+                        </div>
+                        <div class="quick-action-card" data-workflow="prioritize">
+                            <div class="card-icon">⚖️</div>
+                            <h4 class="card-title">Prioritize Features</h4>
+                            <p class="card-description">Apply RICE, ICE, or value-effort frameworks</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recent-section">
+                    <h3 class="section-title">Recent Activity</h3>
+                    <div class="recent-list" id="recent-activity">
+                        <div class="empty-state">
+                            <p>No recent activity. Start by running a workflow above.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Workflows View -->
+            <div id="workflows-view" class="view">
+                <div class="view-header">
+                    <h2 class="view-title">PM Workflows</h2>
+                    <p class="view-subtitle">AI-powered workflows for common PM tasks</p>
+                </div>
+
+                <div class="workflow-categories">
+                    <!-- Strategic Planning -->
+                    <div class="workflow-category">
+                        <h3 class="category-title">📋 Strategic Planning</h3>
+                        <div class="workflow-list">
+                            <div class="workflow-item" data-workflow="prd">
+                                <div class="workflow-header">
+                                    <h4>Product Requirements Document</h4>
+                                    <span class="workflow-badge">PRD</span>
+                                </div>
+                                <p class="workflow-description">Generate comprehensive PRD with problem statement, requirements, success metrics, and technical considerations.</p>
+                                <button class="btn btn-primary workflow-run-btn">Run Workflow</button>
+                            </div>
+                            <div class="workflow-item" data-workflow="roadmap">
+                                <div class="workflow-header">
+                                    <h4>Roadmap Planning</h4>
+                                    <span class="workflow-badge">Roadmap</span>
+                                </div>
+                                <p class="workflow-description">Create themed roadmap with prioritized initiatives, timeline, and dependencies.</p>
+                                <button class="btn btn-primary workflow-run-btn">Run Workflow</button>
+                            </div>
+                            <div class="workflow-item" data-workflow="prioritize">
+                                <div class="workflow-header">
+                                    <h4>Feature Prioritization</h4>
+                                    <span class="workflow-badge">Framework</span>
+                                </div>
+                                <p class="workflow-description">Apply RICE, ICE, or Value-Effort frameworks to prioritize features.</p>
+                                <button class="btn btn-primary workflow-run-btn">Run Workflow</button>
+                            </div>
+                            <div class="workflow-item" data-workflow="okr">
+                                <div class="workflow-header">
+                                    <h4>OKR Management</h4>
+                                    <span class="workflow-badge">OKR</span>
+                                </div>
+                                <p class="workflow-description">Create measurable objectives with key results and track progress.</p>
+                                <button class="btn btn-primary workflow-run-btn">Run Workflow</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Research & Analysis -->
+                    <div class="workflow-category">
+                        <h3 class="category-title">🔍 Research & Analysis</h3>
+                        <div class="workflow-list">
+                            <div class="workflow-item" data-workflow="competitor">
+                                <div class="workflow-header">
+                                    <h4>Competitive Analysis</h4>
+                                    <span class="workflow-badge">Research</span>
+                                </div>
+                                <p class="workflow-description">Research competitor features, pricing, and positioning with strategic insights.</p>
+                                <button class="btn btn-primary workflow-run-btn">Run Workflow</button>
+                            </div>
+                            <div class="workflow-item" data-workflow="user-feedback">
+                                <div class="workflow-header">
+                                    <h4>User Feedback Synthesis</h4>
+                                    <span class="workflow-badge">Research</span>
+                                </div>
+                                <p class="workflow-description">Aggregate and synthesize user feedback from multiple sources.</p>
+                                <button class="btn btn-primary workflow-run-btn">Run Workflow</button>
+                            </div>
+                            <div class="workflow-item" data-workflow="market-research">
+                                <div class="workflow-header">
+                                    <h4>Market Research</h4>
+                                    <span class="workflow-badge">Research</span>
+                                </div>
+                                <p class="workflow-description">Analyze market size, trends, key players, and opportunities.</p>
+                                <button class="btn btn-primary workflow-run-btn">Run Workflow</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Data & Metrics -->
+                    <div class="workflow-category">
+                        <h3 class="category-title">📈 Data & Metrics</h3>
+                        <div class="workflow-list">
+                            <div class="workflow-item" data-workflow="metrics">
+                                <div class="workflow-header">
+                                    <h4>Metrics Dashboard</h4>
+                                    <span class="workflow-badge">Analytics</span>
+                                </div>
+                                <p class="workflow-description">Interpret key product metrics, identify trends, and create narratives.</p>
+                                <button class="btn btn-primary workflow-run-btn">Run Workflow</button>
+                            </div>
+                            <div class="workflow-item" data-workflow="ab-test">
+                                <div class="workflow-header">
+                                    <h4>A/B Test Analysis</h4>
+                                    <span class="workflow-badge">Analytics</span>
+                                </div>
+                                <p class="workflow-description">Interpret experiment results with ship recommendations.</p>
+                                <button class="btn btn-primary workflow-run-btn">Run Workflow</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Stakeholder Management -->
+                    <div class="workflow-category">
+                        <h3 class="category-title">👥 Stakeholder Management</h3>
+                        <div class="workflow-list">
+                            <div class="workflow-item" data-workflow="stakeholder">
+                                <div class="workflow-header">
+                                    <h4>Executive Update</h4>
+                                    <span class="workflow-badge">Communication</span>
+                                </div>
+                                <p class="workflow-description">Generate executive summaries with wins, blockers, and decisions needed.</p>
+                                <button class="btn btn-primary workflow-run-btn">Run Workflow</button>
+                            </div>
+                            <div class="workflow-item" data-workflow="meeting-prep">
+                                <div class="workflow-header">
+                                    <h4>Meeting Preparation</h4>
+                                    <span class="workflow-badge">Communication</span>
+                                </div>
+                                <p class="workflow-description">Prepare agenda, context, and discussion points for meetings.</p>
+                                <button class="btn btn-primary workflow-run-btn">Run Workflow</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Templates View -->
+            <div id="templates-view" class="view">
+                <div class="view-header">
+                    <h2 class="view-title">Document Templates</h2>
+                    <p class="view-subtitle">Pre-built templates for common PM documents</p>
+                </div>
+
+                <div class="template-grid">
+                    <div class="template-card">
+                        <div class="template-icon">📝</div>
+                        <h4 class="template-title">PRD Template</h4>
+                        <p class="template-description">Comprehensive product requirements document structure</p>
+                        <button class="btn btn-secondary" onclick="viewTemplate('prd')">View Template</button>
+                    </div>
+                    <div class="template-card">
+                        <div class="template-icon">🗺️</div>
+                        <h4 class="template-title">Roadmap Template</h4>
+                        <p class="template-description">Quarterly roadmap with initiatives and timelines</p>
+                        <button class="btn btn-secondary" onclick="viewTemplate('roadmap')">View Template</button>
+                    </div>
+                    <div class="template-card">
+                        <div class="template-icon">📊</div>
+                        <h4 class="template-title">OKR Template</h4>
+                        <p class="template-description">Objectives and Key Results framework</p>
+                        <button class="btn btn-secondary" onclick="viewTemplate('okr')">View Template</button>
+                    </div>
+                    <div class="template-card">
+                        <div class="template-icon">🎯</div>
+                        <h4 class="template-title">Sprint Plan Template</h4>
+                        <p class="template-description">Sprint planning with user stories and capacity</p>
+                        <button class="btn btn-secondary" onclick="viewTemplate('sprint')">View Template</button>
+                    </div>
+                    <div class="template-card">
+                        <div class="template-icon">📄</div>
+                        <h4 class="template-title">Decision Doc Template</h4>
+                        <p class="template-description">Document product decisions with context</p>
+                        <button class="btn btn-secondary" onclick="viewTemplate('decision')">View Template</button>
+                    </div>
+                    <div class="template-card">
+                        <div class="template-icon">📋</div>
+                        <h4 class="template-title">Release Notes Template</h4>
+                        <p class="template-description">Customer-facing feature announcements</p>
+                        <button class="btn btn-secondary" onclick="viewTemplate('release-notes')">View Template</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- History View -->
+            <div id="history-view" class="view">
+                <div class="view-header">
+                    <h2 class="view-title">Workflow History</h2>
+                    <p class="view-subtitle">View and manage your past workflow runs</p>
+                </div>
+
+                <div class="history-list" id="history-list">
+                    <div class="empty-state">
+                        <p>No workflow history yet. Run a workflow to see it here.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Workflow Modal -->
+        <div id="workflow-modal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="modal-title" id="modal-title">Run Workflow</h3>
+                    <button class="modal-close" onclick="closeWorkflowModal()">&times;</button>
+                </div>
+                <div class="modal-body" id="modal-body">
+                    <!-- Dynamic workflow form will be inserted here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Output Modal -->
+        <div id="output-modal" class="modal">
+            <div class="modal-content modal-large">
+                <div class="modal-header">
+                    <h3 class="modal-title" id="output-modal-title">Workflow Output</h3>
+                    <div class="modal-actions">
+                        <button class="btn btn-secondary" onclick="copyOutput()">Copy</button>
+                        <button class="btn btn-secondary" onclick="downloadOutput()">Download</button>
+                        <button class="modal-close" onclick="closeOutputModal()">&times;</button>
+                    </div>
+                </div>
+                <div class="modal-body">
+                    <div id="output-content" class="output-content"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/app.js" type="module"></script>
+</body>
+</html>
